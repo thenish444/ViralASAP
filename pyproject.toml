@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "viral-asap"
+version = "1.0.0"
+description = "AI-agent skill and automation pipeline for viral short-form clipping (Whop, Vyro, YouTube Shorts, Instagram Reels, TikTok) with yt-dlp, HyperFrames, Remotion, and VoiceStudio."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = [
+  "viral-clips",
+  "youtube-shorts",
+  "instagram-reels",
+  "tiktok-automation",
+  "whop-content-rewards",
+  "vyro",
+  "hyperframes",
+  "remotion",
+  "voicestudio",
+  "yt-dlp",
+  "ai-video-editor",
+  "antigravity-skill"
+]
+dependencies = [
+  "yt-dlp>=2025.1.1"
+]
+
+[project.optional-dependencies]
+whisper = ["faster-whisper>=1.0.0"]
+voice = ["voicestudio-cli>=0.1.0"]
+dev = ["pytest>=8.0.0"]
+
+[project.scripts]
+viral-asap = "viral_asap.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

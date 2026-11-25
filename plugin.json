@@ -1,0 +1,14 @@
+{
+  "name": "viral-asap",
+  "displayName": "Viral ASAP",
+  "version": "1.0.0",
+  "description": "End-to-end viral short-form clipping agent & toolkit for Whop Content Rewards, Vyro, custom footage, and live trends — powered by yt-dlp, HyperFrames, Remotion, VoiceStudio, and multi-platform SEO scheduling.",
+  "author": {
+    "name": "Viral ASAP Contributors"
+  },
+  "suggestedPrompts": [
+    "Start Viral ASAP and help me pick Whop/Vyro campaigns, custom footage, or today's trending topics",
+    "Find the most engaged YouTube videos for a trending topic, extract viral clips, and render 9:16 shorts",
+    "Optimize SEO metadata and build a 3-4 clips/day schedule for YouTube Shorts, Instagram Reels, and TikTok"
+  ]
+}

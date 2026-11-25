@@ -1,0 +1,43 @@
+# Python & Node artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+node_modules/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+cookies.txt
+*cookies*.txt
+
+# Generated media, downloads, renders, and user workspaces
+workspace/
+downloads/
+renders/
+outputs/
+clips/
+tmp/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.vtt
+*.srt
+
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

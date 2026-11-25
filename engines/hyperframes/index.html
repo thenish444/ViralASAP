@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, height=1920, initial-scale=1.0" />
+  <title>Viral ASAP — HyperFrames 9:16 Composition</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div id="root" data-composition="viral-short" data-width="1080" data-height="1920" data-fps="30">
+    <video id="clip-video" src="./media.mp4" playsinline muted="false"></video>
+    <div class="top-gradient"></div>
+    <div class="bottom-gradient"></div>
+
+    <header class="hook-banner" id="hook-banner">
+      <span class="hook-pill" id="hook-text">WAIT FOR THIS...</span>
+    </header>
+
+    <main class="caption-stage">
+      <div class="caption-box" id="caption-box"></div>
+    </main>
+
+    <footer class="safe-footer">
+      <span class="handle-badge" id="handle-badge">@ViralASAP</span>
+      <div class="progress-track">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+    </footer>
+  </div>
+  <script src="./main.js"></script>
+</body>
+</html>
