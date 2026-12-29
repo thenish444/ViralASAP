@@ -1,5 +1,14 @@
 # Viral ASAP — AI Viral Clipping Agent for Whop, Vyro, YouTube Shorts, Instagram Reels & TikTok
 
+**Turn long videos into short clips for YouTube Shorts, Reels and TikTok.**
+
+For creators and small content teams. It finds the strongest moments in a long video, cuts them to vertical 9:16, adds captions and helps you plan a daily posting schedule. It runs on your own machine.
+
+**Start simple:** use your own video file or a link first. Campaign and payout features are optional.
+
+By [Mohd Danish](https://ansaridanish.com), Head of Performance Marketing. Free and open source, MIT licence.
+
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](./LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Node.js 22+](https://img.shields.io/badge/Node.js-22%2B-green.svg)](https://nodejs.org/)
